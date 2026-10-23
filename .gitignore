@@ -1,0 +1,13 @@
+# .NET / Visual Studio build output
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.pdb
+packages/
+*.nupkg
+
+# Logs / secrets
+*.log
+.env
